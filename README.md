@@ -15,7 +15,7 @@ Aplicativo Android de controle financeiro pessoal, desenvolvido como projeto esc
 
 ---
 
-## 📱 Funcionalidades
+## Funcionalidades
 
 | Recurso | Descrição |
 |---|---|
@@ -30,14 +30,14 @@ Aplicativo Android de controle financeiro pessoal, desenvolvido como projeto esc
 | 🔗 **Compartilhamento** | Permite compartilhar informações do app. |
 | 💡 **Dicas** | Link para um artigo sobre como economizar dinheiro. |
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - [MIT App Inventor](https://appinventor.mit.edu/) 
 - Firebase Realtime Database 
 - Extensão [ChartMaker](https://github.com/MillsCS215AppInventorProj/chartmaker) 
 - API [open.er-api.com](https://open.er-api.com) 
 
-## 🚀 Como abrir o projeto
+## Como abrir o projeto
 
 1. Acesse o [MIT App Inventor](https://ai2.appinventor.mit.edu/).
 2. Vá em **Projects → Import project (.aia) from my computer**.
